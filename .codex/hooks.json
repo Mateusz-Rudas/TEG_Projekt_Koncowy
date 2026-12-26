@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Monitor|PowerShell|mcp__terminal__run_in_terminal",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 '/Users/karol/Desktop/TEG Projekt końcowy/.codex/hooks/git_guard.py'"
+          }
+        ]
+      }
+    ]
+  }
+}
