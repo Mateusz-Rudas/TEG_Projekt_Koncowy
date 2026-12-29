@@ -1,0 +1,14 @@
+# Domyślny jasny motyw Streamlit; sklep (src/ui/src/styles.css) jest do niego dopasowany.
+[theme]
+base = "light"
+
+[server]
+port = 8501
+headless = true
+baseUrlPath = "chat"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
