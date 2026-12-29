@@ -8,6 +8,12 @@
       "port": 8000
     },
     {
+      "name": "chat",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "PATH=\"$HOME/.local/bin:$PATH\" uv run streamlit run src/chat/app.py"],
+      "port": 8501
+    },
+    {
       "name": "ui",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["--prefix", "src/ui", "run", "dev"],
