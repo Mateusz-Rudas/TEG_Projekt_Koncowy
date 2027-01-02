@@ -5,10 +5,12 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from ai.rules import Assessment, Facts, Reason, assess
+from api.chat import router as chat_router
 from api.mock_shop import Order, list_orders
 from api.tickets import Status, Ticket, TicketStore
 
 app = FastAPI(title="Asystent reklamacji i zwrotów")
+app.include_router(chat_router)
 store = TicketStore()
 
 MAX_COMMENTS = 20
