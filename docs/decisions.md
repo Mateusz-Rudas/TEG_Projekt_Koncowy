@@ -68,3 +68,15 @@ Status: przyjęte.
 - Czat to swobodna rozmowa z asystentem AI do zwrotów; usunięte przyciski z zamówieniami i odpowiedziami.
 - Na razie sam frontend do zaplanowania przestrzeni: panel „Twoja sprawa”, sekcje na ocenę, źródła i załączniki oraz wyłączony przycisk zgłoszenia.
 - Skutek: z czatu nie da się ocenić sprawy ani utworzyć zgłoszenia, dopóki nie będzie agenta. `src/chat/scenario.py` zostaje w repo, ale czat go nie używa.
+
+## 2026-12-15: zasady sklepu i zakres korpusu (dopisane 2027-01-02)
+
+Status: przyjęte.
+
+- Obsługujemy też firmy. Konsumenci i osoby fizyczne, dla których zakup nie ma charakteru zawodowego, mają prawa konsumenta; pozostałe firmy rękojmię, której nie ograniczamy.
+- Dobrowolny zwrot do 30 dni przysługuje także firmom; wymaga oryginalnego opakowania.
+- Słuchawki są zwrotne; sklep nie powołuje się na wyłączenie higieniczne.
+- Za odesłanie płaci klient; sklep przy niezgodności z umową, błędnej wysyłce i uszkodzeniu w transporcie.
+- Zachowanie asystenta: uszkodzeń z winy klienta nie rozstrzyga (przekazuje pracownikowi), sprawy powyżej 5000 zł trafiają do człowieka, po odmowie reklamacji w 2–3 zdaniach informuje o pozasądowym rozwiązywaniu sporów.
+- Korpus to akty prawne i własna polityka sklepu; treści UOKiK nie kopiujemy.
+- Do zrobienia w kodzie: ścieżka dla firm, próg 5000 zł, eskalacja uszkodzeń, święta w terminach.

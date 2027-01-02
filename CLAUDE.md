@@ -50,6 +50,7 @@ Hosting demo: `deploy/cloudflare/` (opis w `README.md`). Frontend nie ma jeszcze
 - `src/api`: endpointy, mock sklepu (`mock_shop.py`), zgłoszenia w pamięci (`tickets.py`).
 - `src/ui`: strona sklepu, panel konta.
 - `src/chat`: czat w Streamlit; rozmawia z API przez HTTP, układ z `streamlit/demo-ai-assistant`; wygląd sklepu dopasowany do domyślnego motywu Streamlit.
+- `data/corpus` (przepisy), `data/policy` (regulamin, zasady zwrotów, FAQ): korpus dla RAG; źródła w `docs/zrodla.md`.
 - `tests/unit`, `tests/integration`: pytest.
 - `docs`: architektura i decyzje. `.claude`: konfiguracja agenta.
 
